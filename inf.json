@@ -1,15 +1,28 @@
 {
   "name": "kshell",
   "author": "kriaiss",
-  "version": "1.0.2",
-  "description": "minimalist n lightweight overlay shell",
+  "version": "1.0.4",
+  "ktools_version": "2.0.0",
+  "description": "tabbed liquid glass overlay and desktop widget host",
+  "readme": "tabbed liquid glass workspace overlay and desktop widget container for tool plugins.\n\n**highlights:**\n- **keyboard navigation**: open or close with `cmd+space` (customizable), switch tabs with `⌘1`–`⌘0` or `⌘←`/`⌘→`, and dismiss with `esc`\n- **desktop widget mode**: toggle between a floating overlay and a persistent desktop widget view on your wallpaper\n- **tab pinning & sync**: right-click tabs to pin different startup tabs per mode or keep them synced via **toggle tab sync**\n\n**requires:** optional `kpaper` (only for desktop widget mode) · **dependencies:** none",
+  "preview": "kshell_dark.png",
+  "screenshots": [
+    "kshell_dark.png",
+    "kshell_light.png"
+  ],
   "dependencies": [],
-  "keybinds": {
-    "toggle_shell": {
+  "settings": [
+    "toggle desktop widget",
+    "toggle tab sync"
+  ],
+  "hotkeys": {
+    "toggle_kshell": {
       "label": "open kshell",
-      "keycode": 49,
-      "modifiers": 1048576,
-      "callback": "toggle"
+      "hotkey": "cmd+space",
+      "callback": "toggle_kshell"
     }
-  }
+  },
+  "preserve": [
+    "kshell.json"
+  ]
 }
